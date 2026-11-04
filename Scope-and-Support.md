@@ -19,3 +19,10 @@ and triages security reports. There is no promised response SLA.
 Project-owned materials use [MIT](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/LICENSE). See the
 [third-party notices](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/THIRD_PARTY_NOTICES.md) for external components
 and source rights.
+
+## Report a problem
+
+Open a [public issue](https://github.com/jeremylongworth-source/AgentAgriculture/issues)
+for an ordinary bug with a minimal synthetic reproduction. For a vulnerability,
+sign in to GitHub and use **Report a vulnerability** on the
+[Advisories page](https://github.com/jeremylongworth-source/AgentAgriculture/security/advisories).

@@ -13,3 +13,12 @@
 Use the [catalog](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/router/catalog.json) for an individual skill. The
 [routing guide](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/agents/AGENTS.ecosystem.md) explains required inputs
 and how the router handles missing context or requests outside scope.
+
+## Choose the next step
+
+For selected local purchase and receiving records, follow
+[Records to Review](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Records-to-Review).
+For another composition, open its source guide and locate the required context,
+synthetic example, expected output and review conditions. The
+[skill catalog](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Skill-Catalog)
+lists the individual skill files in composition order.

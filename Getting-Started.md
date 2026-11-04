@@ -24,3 +24,11 @@ This example uses invented observations. For record reconciliation, follow the
 [English walkthrough](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/examples/records-to-review/en.md) or
 [French walkthrough](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/examples/records-to-review/fr.md) with the
 [current CLI instructions](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/docs/workflows/local-pipeline.md).
+
+To see the French version, repeat the helper command with
+`tests/fixtures/ecosystem/context/crop-fr.json` and `examples/ecosystem/crop-fr.json`.
+Both examples produce a local draft with gaps for human review. Compare the
+observation identifiers and states across the two outputs.
+
+To inspect which composition the context selects before running a helper, see
+[Routing and states](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Routing-and-States).
