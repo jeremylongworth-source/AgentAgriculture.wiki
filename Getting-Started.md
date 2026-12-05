@@ -8,6 +8,12 @@
    inputs specified by the guide. Keep source identifiers and unknown values
    visible in the output.
 
+## Try a bilingual reconciliation
+
+Compare the [English](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/examples/records-to-review/en.md) and [French](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/examples/records-to-review/fr.md) invented records. Walk through which entries were included, which were left out, and why the reviewed subtotal is different from the raw total. Keep unresolved records in the handoff.
+
+Use the current source entry point described in the repository README. The walkthroughs show historical example data; the repository record engine is 0.1.0a3.
+
 ## Run the crop example
 
 From the repository root, use PowerShell on Windows x64 with CPython 3.14.3.
