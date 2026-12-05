@@ -32,6 +32,14 @@ A **skill** gives an agent instructions for one task. A **composition** puts ski
 
 The record CLI can process selected local records. The other executable helpers use invented inputs. Keep original evidence and corrections separate, and carry missing information into the handoff. Field effectiveness, professional or regulatory decisions, and live integrations require separate evidence. Use invented examples when filing a public issue. [Scope and support](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Scope-and-Support)
 
+## Try a bilingual reconciliation
+
+[Open the walkthrough](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Getting-Started#try-a-bilingual-reconciliation).
+
+## Support AgentAgriculture
+
+Help fund bilingual examples, stronger checks for incomplete records, and clearer evidence summaries that Canadian farm teams and advisers can review. [Sponsor AgentAgriculture development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
+
 ## Explore or contribute
 
 - **Reproduce the checks** for catalog structure, routing scenarios, and synthetic workflows. [Validation and testing](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Validation-and-Testing)
